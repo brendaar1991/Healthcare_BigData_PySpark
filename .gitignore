@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+data/
+*.zip
+*.log
+
+machine_learning_backup.py

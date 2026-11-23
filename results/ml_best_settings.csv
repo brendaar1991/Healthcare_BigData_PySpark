@@ -1,0 +1,16 @@
+Approach,Model,max_depth,min_samples_leaf
+Scikit-Learn,1,5,10
+Scikit-Learn,2,5,30
+Scikit-Learn,3,10,10
+Spark MLlib,1,5,10
+Spark MLlib,2,5,10
+Spark MLlib,3,5,10
+Spark RDD 2,1,5,10
+Spark RDD 2,2,5,30
+Spark RDD 2,3,10,10
+Spark RDD 4,1,5,10
+Spark RDD 4,2,5,30
+Spark RDD 4,3,10,10
+Spark RDD 8,1,5,10
+Spark RDD 8,2,5,30
+Spark RDD 8,3,10,10

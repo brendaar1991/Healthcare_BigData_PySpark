@@ -1,0 +1,29 @@
+{
+    "dataset": "Synthea healthcare data",
+    "target": "Had at least one inpatient encounter",
+    "features": [
+        "AGE",
+        "LAT",
+        "LON"
+    ],
+    "train_test_split": "80/20",
+    "inner_folds": 2,
+    "models": 3,
+    "hyperparameters": {
+        "max_depth": "Limits how deep the tree can grow",
+        "min_samples_leaf": "Minimum records allowed in a leaf",
+        "criterion": "Measures how the tree chooses splits; default is gini"
+    },
+    "tested_values": {
+        "max_depth": [
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            10,
+            30
+        ]
+    },
+    "spark_mode": "local[2]",
+    "timing": "Model tuning, training and prediction only; excludes file loading and preprocessing"
+}

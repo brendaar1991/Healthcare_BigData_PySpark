@@ -73,7 +73,7 @@ training data before inner cross-validation.
 ## Project Files
 
 - `main.py` – Data processing, joins, and storage performance tests
-- `machine_learning.py` – Initial machine learning experiments
+- `mechine_learning.py` – Initial machine learning experiments
 - `nested_cross_validation.py` – 10x2 nested cross-validation tests
 - `results/` – Saved graphs and test results
 - `requirements.txt` – Python packages needed for the project
@@ -116,7 +116,7 @@ python main.py
 Run the initial machine learning tests:
 
 ```bash
-python machine_learning.py
+python mechine_learning.py
 ```
 
 Run the nested cross-validation tests:
